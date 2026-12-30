@@ -1,0 +1,4 @@
+T02: T02
+Expected: Reject empty input
+Observed: Rejected: input contains no data rows
+Result: PASS

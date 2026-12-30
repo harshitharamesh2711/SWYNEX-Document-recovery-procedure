@@ -1,0 +1,4 @@
+T03: T03
+Expected: Reject negative requests
+Observed: Rejected: row 2: requests must be non-negative
+Result: PASS

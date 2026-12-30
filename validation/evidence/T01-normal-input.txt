@@ -1,0 +1,4 @@
+T01: T01
+Expected: Accept 24 valid records
+Observed: Accepted 24 records
+Result: PASS

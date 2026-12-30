@@ -1,0 +1,5 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,T01,Accept 24 valid records,Accepted 24 records,PASS,T01-normal-input.txt
+T02,T02,Reject empty input,Rejected: input contains no data rows,PASS,T02-empty-input.txt
+T03,T03,Reject negative requests,Rejected: row 2: requests must be non-negative,PASS,T03-constraint-violation.txt
+T04,T04,"Create verified backup, recover and roll back",backup checksum match; recovered checksum match; working copy restored,PASS,T04-backup-rollback-recovery.txt
